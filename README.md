@@ -1,5 +1,17 @@
 # csp-parse
 
+> **Dieses Repository ist stillgelegt (24.09.2026).** Das Crate lebt weiter, aber
+> die Quelle ist jetzt das Monorepo
+> **[casoon/barrierlab](https://github.com/casoon/barrierlab)** — dort liegt es
+> unter `crates/csp-parse/`, mit der vollständigen Historie dieses Repositorys, neben
+> `html-conform`, das es benutzt.
+>
+> - **crates.io bleibt unverändert.** Was danach erscheint, kommt aus barrierlab.
+> - **Änderungen und Fehler** gehören dorthin. Hier wird nichts mehr gebaut.
+> - Doku: <https://casoon.github.io/barrierlab/>
+>
+> Der Text unten beschreibt den Stand bei der Stilllegung.
+
 A pure-Rust implementation of the [Content Security Policy Level 3](https://www.w3.org/TR/CSP3/)
 directive grammar — parses a serialized CSP (or a comma-separated list of
 policies, as sent in the `Content-Security-Policy` HTTP header) and
